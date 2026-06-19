@@ -4,7 +4,7 @@ const SECTIONS=["home","skills","education","achievements","projects","blog","re
 
 /* ===== LOADING SCREEN ===== */
 function runLoader(){
-  const loader=$("#loader"),fill=$("#loaderFill"),pct=$("#loaderPct"),msg=$("#loaderMsg");
+  const loader=$("#loader"),pct=$("#loaderPct"),msg=$("#loaderMsg");
   if(!loader)return Promise.resolve();
   document.body.classList.add("loading");
   const messages=["Initializing systems","Loading 3D models","Compiling experiences","Almost there"];
@@ -16,8 +16,7 @@ function runLoader(){
       const elapsed=performance.now()-startTime;
       const targetByTime=Math.min(100,(elapsed/minDuration)*100);
       progress=Math.min(targetByTime,progress+Math.random()*2.2+0.7);
-      if(fill)fill.style.width=progress+"%";
-      if(pct)pct.innerHTML="Loading <b>"+Math.floor(progress)+"%</b>";
+      if(pct)pct.textContent=Math.floor(progress)+"%";
       const msgIdx=Math.min(messages.length-1,Math.floor(progress/25));
       if(msg&&msg.dataset.idx!=msgIdx){msg.dataset.idx=msgIdx;msg.textContent=messages[msgIdx]}
       if(progress<100)requestAnimationFrame(tick);
@@ -40,7 +39,7 @@ function constellation(){const c=$("#bgCanvas");if(!c)return;const ctx=c.getCont
   if(matchMedia("(prefers-reduced-motion:reduce)").matches){c.style.display="none";return}
   let w,h,pts,mouse={x:-999,y:-999};
   function sz(){w=c.width=innerWidth;h=c.height=innerHeight;pts=Array.from({length:Math.min(50,Math.floor(w*h/28000))},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25}))}
-  function acc(){return getComputedStyle(document.documentElement).getPropertyValue("--accent").trim()||"#00ff9c"}
+  function acc(){return getComputedStyle(document.documentElement).getPropertyValue("--accent").trim()||"#3B82F6"}
   function h2r(x){x=x.replace("#","");if(x.length===3)x=x.split("").map(c=>c+c).join("");const n=parseInt(x,16);return[(n>>16)&255,(n>>8)&255,n&255]}
   function draw(){ctx.clearRect(0,0,w,h);const[r,g,b]=h2r(acc());
     for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;ctx.beginPath();ctx.arc(p.x,p.y,1.3,0,7);ctx.fillStyle=`rgba(${r},${g},${b},.42)`;ctx.fill()}
@@ -50,7 +49,7 @@ function constellation(){const c=$("#bgCanvas");if(!c)return;const ctx=c.getCont
   addEventListener("resize",sz);addEventListener("mousemove",e=>{mouse.x=e.clientX;mouse.y=e.clientY});addEventListener("mouseout",()=>{mouse.x=mouse.y=-999});sz();draw()}
 
 /* ===== ANIMATED NAME ===== */
-const TYPED=["I am Abdul Rafay","I am Software Engineer","Web Developer","Creator | Designer"];
+const TYPED=["I am Abdul Rafay","I am Software Engineer","Full-Stack Web Developer","Creator | Designer | Builder","Agentic AI Enthusiast"];
 let tIdx=0;
 function typeHero(){const box=$("#heroTyped");if(!box)return;
   function show(idx){box.innerHTML="";const line=TYPED[idx];const el=document.createElement("div");el.className="typed-line";box.appendChild(el);
@@ -128,7 +127,7 @@ async function init(){
 
   /* AOS init */
   if(window.AOS){
-    AOS.init({duration:700,easing:"ease-out-cubic",once:true,offset:80,delay:0});
+    AOS.init({duration:700,easing:"ease-out-cubic",once:false,mirror:true,offset:80,delay:0});
   }
 
   /* nav */
