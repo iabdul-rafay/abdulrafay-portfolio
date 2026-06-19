@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Abdul Rafay — Portfolio
 
 A single-page scrolling portfolio. Everything lives on one page — scroll to move
@@ -37,3 +38,7 @@ js/main.js        scroll-spy nav, animated name, blog engine
 assets/           CV PDF
 vercel.json       Vercel config
 ```
+=======
+# abdulrafay-portfolio
+My Portfolio Website
+>>>>>>> b3d04e1325a11c453290a6bcb91dc4b4826c8730
