@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Abdul Rafay — Software Engineer · Web Developer · Agentic AI</title>
+<meta name="description" content="Abdul Rafay — Software Engineer, Web Developer and Agentic AI enthusiast. Portfolio."/>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2306141a'/><text x='50' y='68' font-family='monospace' font-size='52' font-weight='900' fill='%2300ff9c' text-anchor='middle'>AR</text></svg>"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css"/>
+<link rel="stylesheet" href="css/style.css"/>
+<script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.97/build/spline-viewer.js"></script>
+</head>
+<body class="loading">
+
+<!-- ============ LOADING SCREEN — Aurora Orbital ============ -->
+<div id="loader">
+  <div class="loader-aurora"></div>
+  <div class="loader-aurora b"></div>
+  <div class="loader-inner">
+    <div class="orbital">
+      <div class="orb-ring"></div>
+      <div class="orb-ring r2"></div>
+      <div class="orb-ring r3"></div>
+      <div class="orb-dot d1"></div>
+      <div class="orb-dot d2"></div>
+      <div class="orb-dot d3"></div>
+      <div class="orb-core"><div class="orb-core-text">AR</div></div>
+    </div>
+    <div class="loader-brand">ABDUL&nbsp;RAFAY</div>
+    <div class="loader-bar"><div class="loader-bar-fill" id="loaderFill"></div></div>
+    <div class="loader-pct" id="loaderPct">Loading <b>0%</b></div>
+    <div class="loader-msg" id="loaderMsg" data-idx="-1">Initializing systems</div>
+  </div>
+</div>
+
+<div class="bg-grid"></div><div class="orb a"></div><div class="orb b"></div><canvas id="bgCanvas"></canvas><div id="progress"></div>
+
+<header>
+<a href="#sec-home" class="brand" data-go="home">Portfolio<span class="dot">.</span></a>
+<nav class="nav-center" id="navCenter">
+<a class="nav-link" data-go="home" href="#sec-home">Home</a>
+<a class="nav-link" data-go="skills" href="#sec-skills">Skills</a>
+<a class="nav-link" data-go="education" href="#sec-education">Education</a>
+<a class="nav-link" data-go="achievements" href="#sec-achievements">Achievements</a>
+<a class="nav-link" data-go="projects" href="#sec-projects">Projects</a>
+<a class="nav-link" data-go="blog" href="#sec-blog">Blog</a>
+<a class="nav-link" data-go="contact" href="#sec-contact">Contact</a>
+</nav>
+<div class="nav-right">
+<button class="theme-toggle" id="themeToggle" aria-label="Theme"><span class="knob"><svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></span></button>
+<a class="nav-cta" data-go="projects" href="#sec-projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h5l2 2h11v9a2 2 0 01-2 2H3z"/></svg><span>Projects</span></a>
+<button class="hamburger" id="hamb" aria-label="Menu"><span></span><span></span><span></span></button>
+</div>
+</header>
+
+<!-- ============ HOME ============ -->
+<section class="section hero-section" id="sec-home">
+<div class="hero">
+<div data-aos="fade-right" data-aos-duration="900">
+<span class="hero-status"><span class="live"></span>Open to internships &middot; 2026</span>
+<div class="hero-typed" id="heroTyped"></div>
+<h1 class="tagline">Hi, I&rsquo;m <b>Abdul Rafay</b> &mdash; Software Engineer, Web Developer &amp; Agentic AI enthusiast.</h1>
+<p class="hero-desc">Building intelligent systems with ML and agentic AI, crafting clean web apps end to end. Final Year BS Software Engineering @ CUST, Islamabad.</p>
+<div class="cta-row">
+<a class="btn btn-primary" data-go="projects" href="#sec-projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>View Projects</a>
+<a class="btn btn-ghost" href="assets/Abdul_Rafay_CV.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>Download CV</a>
+</div>
+<div class="social-row si"></div>
+</div>
+<div class="hero-visual" data-aos="fade-left" data-aos-duration="900" data-aos-delay="200">
+<div class="terminal"><div class="term-bar"><span class="d r"></span><span class="d y"></span><span class="d g"></span><span>rafay@dev</span></div><div class="term-body" id="term"></div></div>
+</div>
+<div class="stats" data-aos="fade-up" data-aos-delay="300">
+<div class="stat"><div class="n" data-count="8">0</div><div class="l">Projects</div></div>
+<div class="stat"><div class="n" data-count="2">0</div><div class="l">Hackathons</div></div>
+<div class="stat"><div class="n" data-count="6">0</div><div class="l">Certifications</div></div>
+<div class="stat"><div class="n" data-count="15" data-suffix="+">0</div><div class="l">Technologies</div></div>
+</div>
+</div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section" id="sec-skills">
+<div class="section-head" data-aos="fade-up"><span class="eyebrow">Tech Stack</span><h2 class="section-title">My <span class="hl">Tech Stack</span></h2><p class="section-sub">Tools and technologies I use to build intelligent, data-driven solutions.</p></div>
+<div class="skill-cards" id="skillCards"></div>
+<h3 class="sub" data-aos="fade-up"><span class="bar"></span>Core Proficiency<span class="bar"></span></h3>
+<div class="card" data-aos="fade-up"><div class="skill-bars" id="skillBars"></div></div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section class="section" id="sec-education">
+<div class="section-head" data-aos="fade-up"><span class="eyebrow">About Me</span><h2 class="section-title">Education &amp; <span class="hl">Experience</span></h2><p class="section-sub">My academic journey and professional background.</p></div>
+<div class="about-grid">
+<div class="card profile-card" data-aos="fade-right"><div class="ring"><div class="ph">AR</div></div><h3>Abdul Rafay</h3><div class="role">Full-Stack Developer &amp; AI Builder</div>
+<div class="pmeta"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.6-7-11a7 7 0 1114 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Rawalpindi / Islamabad, Pakistan</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12A10 10 0 1112 2v10z"/><path d="M12 2a10 10 0 0110 10h-10z"/></svg><span>BS Software Engineering &middot; CUST</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>iamrafay64@gmail.com</span></div></div>
+<div class="chips"><span class="chip">Agentic AI</span><span class="chip">Web Dev</span><span class="chip">IoT</span><span class="chip">ML</span></div></div>
+<div class="about-bio" data-aos="fade-left"><p>Final Year Software Engineering student at CUST with experience in web development, AI-powered applications, IoT systems, and software engineering projects. Seeking internship opportunities in Web Development and Agentic AI while working on my Final Year Project.</p><p>Skilled in responsive web applications, AI integration, problem-solving, and teamwork. From AI cooking assistants to NFT marketplaces and IoT home automation &mdash; I enjoy building at the intersection of clean engineering and emerging tech.</p>
+<div class="facts"><div class="fact"><span>&#128301;</span><span>Building <b>AI-driven agentic web apps</b></span></div><div class="fact"><span>&#127793;</span><span>Learning <b>Cloud Architecture &amp; DevOps</b></span></div><div class="fact"><span>&#128172;</span><span>Ask me about <b>Web Dev, APIs &amp; System Design</b></span></div><div class="fact"><span>&#9889;</span><span>Fun fact: <b>I turn coffee &#9749; into code</b></span></div></div>
+<h3 class="tl-sub"><span class="bar"></span>Education</h3>
+<div class="timeline"><div class="tl-item"><div class="tl-when">2023 &mdash; Present</div><h4>BS Software Engineering</h4><div class="tl-where">Capital University of Science and Technology (CUST)</div><div class="tl-desc">Full-stack development, AI/ML, IoT, and a final-year project.</div></div><div class="tl-item"><div class="tl-when">2020 &mdash; 2022</div><h4>ICS (Computer Science)</h4><div class="tl-where">Punjab College, Rawalpindi</div></div><div class="tl-item"><div class="tl-when">2018 &mdash; 2020</div><h4>Matriculation</h4><div class="tl-where">Honhaar Grammar School</div></div></div>
+<h3 class="tl-sub"><span class="bar"></span>Internship Objective</h3>
+<div class="timeline"><div class="tl-item"><div class="tl-when">2026</div><h4>Seeking Internship</h4><div class="tl-where">Web Development &middot; AI &amp; Agentic AI Development &middot; Software Engineering</div><div class="tl-desc">Open to roles where I can build real products with modern web and AI stacks.</div></div></div>
+<div class="card fyp"><div class="tag">In Progress</div><h4>myVISTA &mdash; Software Engineering Project</h4><p>Collaborated on software development, UI implementation and testing. IoT + mobile home-automation: voice commands, hand gestures, real-time database.</p><div class="feat"><span>Voice</span><span>Gestures</span><span>Real-time DB</span><span>IoT</span><span>Mobile</span></div></div>
+</div></div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section class="section" id="sec-achievements">
+<div class="section-head" data-aos="fade-up"><span class="eyebrow">Recognition</span><h2 class="section-title">Achievements &amp; <span class="hl">Certifications</span></h2><p class="section-sub">Hackathons, university roles and certifications.</p></div>
+<div class="about-grid">
+<div data-aos="fade-right"><h3 class="tl-sub" style="justify-content:flex-start"><span class="bar"></span>Distinctions</h3>
+<div class="timeline"><div class="tl-item"><div class="tl-when">2024 &amp; 2026</div><h4>Hackathon Participant &mdash; CUST</h4><div class="tl-desc">Participated in CUST Hackathons. Shipped Bio-Scout Pakistan and the AI Tax Portal.</div></div><div class="tl-item"><div class="tl-when">2025 &mdash; Present</div><h4>Final Year Project &mdash; myVISTA</h4><div class="tl-desc">Collaborative software engineering project currently in development.</div></div><div class="tl-item"><div class="tl-when">2025</div><h4>Internship Completed</h4><div class="tl-desc">Web development &amp; data science internship at Ezyline.</div></div></div></div>
+<div data-aos="fade-left"><h3 class="tl-sub" style="justify-content:flex-start"><span class="bar"></span>Certifications &amp; Roles</h3>
+<div class="cert-grid" id="certGrid"></div></div>
+</div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section" id="sec-projects">
+<div class="section-head" data-aos="fade-up"><span class="eyebrow">Selected Work</span><h2 class="section-title">Projects &amp; <span class="hl">Experiments</span></h2><p class="section-sub">Things I&rsquo;ve built across AI, web, blockchain and IoT.</p></div>
+<div class="proj-head" data-aos="fade-up"><a class="btn btn-ghost" href="https://github.com/iabdul-rafay" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 008.4 22.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 016 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0012 .5z"/></svg>All Repos</a></div>
+<div class="filters" id="filters" data-aos="fade-up"></div>
+<div class="proj-grid" id="projGrid"></div>
+</section>
+
+<!-- ============ BLOG ============ -->
+<section class="section" id="sec-blog">
+<div class="section-head" data-aos="fade-up"><span class="eyebrow">Writing &amp; Notes</span><h2 class="section-title">Dev <span class="hl">Journal</span></h2><p class="section-sub">Thoughts on agentic AI, full-stack building and project lessons.</p></div>
+<div class="proj-head" data-aos="fade-up"><button class="btn btn-primary" id="writeBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Write a post</button></div>
+<div class="blog-ctrl" data-aos="fade-up"><div class="blog-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg><input id="blogSearch" placeholder="Search posts…"/></div><div class="blog-tags" id="blogTags"></div></div>
+<div class="blog-grid" id="blogGrid"></div>
+</section>
+
+<!-- ============ RESUME ============ -->
+<section class="section" id="sec-resume">
+<div class="section-head" data-aos="fade-up"><span class="eyebrow">Resume</span><h2 class="section-title">My <span class="hl">CV</span></h2><p class="section-sub">Download or view my full resume below.</p></div>
+<div class="resume-box" data-aos="fade-up">
+<div style="display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap">
+<a class="btn btn-primary" href="assets/Abdul_Rafay_CV.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>Download PDF</a>
+<a class="btn btn-ghost" href="assets/Abdul_Rafay_CV.pdf" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v5a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h5"/></svg>Open in new tab</a>
+</div>
+<object class="pdf-frame" data="assets/Abdul_Rafay_CV.pdf" type="application/pdf"><div class="card" style="padding:3rem"><p style="color:var(--text-soft)">Browser can&rsquo;t display inline PDF.</p><a class="btn btn-primary" href="assets/Abdul_Rafay_CV.pdf" download style="margin-top:1rem">Download CV</a></div></object>
+</div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="sec-contact">
+<div class="section-head" data-aos="fade-up"><span class="eyebrow">Get in touch</span><h2 class="section-title">Let&rsquo;s build <span class="hl">something</span></h2><p class="section-sub">Internship, project, or shop-talk about web &amp; AI? I reply fast.</p></div>
+<div class="contact-grid">
+<div class="contact-info" data-aos="fade-right">
+<div class="line"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><div class="k">Email</div><div class="v"><a href="mailto:iamrafay64@gmail.com">iamrafay64@gmail.com</a></div></div></div>
+<div class="line"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.6-7-11a7 7 0 1114 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><div class="k">Location</div><div class="v">Rawalpindi / Islamabad, Pakistan</div></div></div>
+<div class="line"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg></span><div><div class="k">University</div><div class="v">Capital University of Science &amp; Technology, Islamabad</div></div></div>
+<div class="line" style="border-bottom:none"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 008.4 22.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 016 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0012 .5z"/></svg></span><div><div class="k">GitHub</div><div class="v"><a href="https://github.com/iabdul-rafay" target="_blank">github.com/iabdul-rafay</a></div></div></div>
+<div class="social-row si" style="margin-top:1.3rem"></div></div>
+<form class="card" id="contactForm" data-aos="fade-left">
+<div class="field"><label for="cn">Name</label><input id="cn" required placeholder="Your name"/></div>
+<div class="field"><label for="ce">Email</label><input id="ce" type="email" required placeholder="you@example.com"/></div>
+<div class="field"><label for="cs">Subject</label><input id="cs" placeholder="What is this about?"/></div>
+<div class="field"><label for="cm">Message</label><textarea id="cm" required placeholder="Tell me about your idea…"></textarea></div>
+<button type="submit" class="btn btn-primary" style="width:100%;justify-content:center"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>Send Message</button>
+<p class="form-note">Opens your email app with the message pre-filled.</p></form></div>
+</section>
+
+<!-- MODALS -->
+<div class="mbg" id="readerBg"><article class="modal reader" id="reader">
+<button class="xb" id="closeR"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+<div class="rmeta" id="rmeta"></div><h2 id="rtitle"></h2><div class="rtags" id="rtags"></div><div class="rbody" id="rbody"></div>
+<div class="rfoot"><button class="lbtn" id="rlike"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 5.6a5 5 0 00-7.1 0L12 7.3l-1.7-1.7a5 5 0 10-7.1 7.1L12 21l8.8-8.3a5 5 0 000-7.1z"/></svg><span id="rlikes">0</span></button>
+<button class="del-post" id="rdelete">Delete</button></div></article></div>
+<div class="mbg" id="composeBg"><div class="modal">
+<button class="xb" id="closeC"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+<h2 style="font-size:1.3rem">Write a post</h2><p style="font-size:.74rem;color:var(--muted);margin:.2rem 0 1rem">Posts save in your browser.</p>
+<div class="field"><label>Title</label><input id="bTitle" placeholder="Title…"/></div>
+<div class="field"><label>Tags</label><input id="bTags" placeholder="Agentic AI, Web Dev"/></div>
+<div class="field"><label>Content</label><textarea id="bBody" style="min-height:200px" placeholder="Write here…"></textarea></div>
+<button class="btn btn-primary" id="pubPost" style="width:100%;justify-content:center">Publish</button></div></div>
+
+<footer>
+<svg class="fwave" viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="var(--accent)" d="M0 30Q180 0 360 30T720 30T1080 30T1440 30V60H0Z" opacity=".45"/></svg>
+<div class="finner"><div class="fleft">Built with <span class="heart">&hearts;</span> by <b>Abdul Rafay</b> &middot; <span id="year"></span></div><div class="fsocial si"></div></div>
+</footer>
+<!-- ============ SPLINE CURSOR FOLLOWER (interactive 3D scene that reacts to your mouse) ============ -->
+<div class="spline-bot" id="splineBot">
+  <button class="spline-toggle" id="splineToggle" aria-label="Minimize 3D scene"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14"/></svg></button>
+  <spline-viewer url="https://prod.spline.design/Q9Vrp0ybUZmU3Y39/scene.splinecode" loading="eager"></spline-viewer>
+  <div class="hide-wm"></div>
+</div>
+
+<button class="totop" id="toTop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body></html>
